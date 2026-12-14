@@ -212,18 +212,18 @@ packages:
     dependency: "direct main"
     description:
       name: games_services
-      sha256: ee42b3b1a86fc20f27ccd383f8c32d1a0297cd6afd121c8827d2b946118c3507
+      sha256: d15abe93d8e5e241b2ba17b88f75eae01dc8b9208072509b8d42cb81b8ff0e99
       url: "https://pub.dev"
     source: hosted
-    version: "5.3.0"
+    version: "5.4.2"
   games_services_platform_interface:
     dependency: transitive
     description:
       name: games_services_platform_interface
-      sha256: "171eb476db388e2162bd4a29a36153e8bcd28a67f4712a99763f38e7d1b70a03"
+      sha256: b8f1c68b46ffcfb2cd756f7e6ccd0bb69365c61ce12cb6304d9fa4765424ff16
       url: "https://pub.dev"
     source: hosted
-    version: "5.3.0"
+    version: "5.4.0"
   get:
     dependency: "direct main"
     description:
@@ -368,6 +368,14 @@ packages:
       url: "https://pub.dev"
     source: hosted
     version: "6.1.0"
+  listen:
+    dependency: transitive
+    description:
+      name: listen
+      sha256: "47501a08016a43fcad79252439d723f50f14f88fa7bfd8a177e0a417e5c9e1f2"
+      url: "https://pub.dev"
+    source: hosted
+    version: "1.0.1"
   logging:
     dependency: transitive
     description:
@@ -713,10 +721,10 @@ packages:
     dependency: transitive
     description:
       name: test_api
-      sha256: "2a122cbe059f8b610d3a5415f42e255b6c17b1f21eee1d960f31080237fb4f11"
+      sha256: "0a10344e901e5b2e63819567951cb6a06673ed6b84f40462188ff5a0c41f371f"
       url: "https://pub.dev"
     source: hosted
-    version: "0.7.12"
+    version: "0.7.14"
   typed_data:
     dependency: transitive
     description:
