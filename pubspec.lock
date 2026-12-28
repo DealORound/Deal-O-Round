@@ -194,10 +194,10 @@ packages:
     dependency: "direct main"
     description:
       name: flutter_soloud
-      sha256: "9a439ebd477ee7b1c5cdf0f70765fbfae21b484b5b5bfd1446057f61b4111003"
+      sha256: "8ba769d6f837b84b764d76f95d38a78f9c2557dfd2e5591d3fc818b031582507"
       url: "https://pub.dev"
     source: hosted
-    version: "5.2.3"
+    version: "5.6.1"
   flutter_test:
     dependency: "direct dev"
     description: flutter
