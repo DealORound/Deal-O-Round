@@ -1,7 +1,7 @@
 import 'dart:math';
 
 import 'package:get/get.dart';
-import 'package:flutter/material.dart';
+import 'package:flutter/widgets.dart';
 
 double chipSize(BuildContext context) {
   final size = context.mediaQuerySize;

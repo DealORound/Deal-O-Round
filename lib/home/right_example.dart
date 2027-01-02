@@ -1,4 +1,4 @@
-import 'package:flutter/material.dart';
+import 'package:flutter/widgets.dart';
 
 import '../game/logic/play_card.dart';
 import '../game/logic/suit.dart';
